@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
+  <title id="title">GUNSTER — Developer Profile</title>
+  <desc id="desc">A dark graphite and midnight-blue developer banner with refined cyan circuitry, code motifs, and GUNSTER branding.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080b12"/><stop offset=".55" stop-color="#0c1422"/><stop offset="1" stop-color="#101b2c"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#42d6c5"/><stop offset="1" stop-color="#4b8dff"/></linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#1e8d9a" stop-opacity=".22"/><stop offset="1" stop-color="#1e8d9a" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bb4d0" stroke-opacity=".075" stroke-width="1"/></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+  <rect width="1500" height="500" fill="url(#bg)"/>
+  <rect width="1500" height="500" fill="url(#grid)"/>
+  <ellipse cx="1160" cy="230" rx="420" ry="300" fill="url(#halo)" filter="url(#soft)"/>
+  <g fill="none" stroke="url(#glow)" stroke-opacity=".32" stroke-width="2">
+    <path d="M920 0V76H1044V130H1165V190H1275V246H1500"/>
+    <path d="M1010 0V42H1128V94H1238V148H1368V206H1500"/>
+    <path d="M930 500V432H1048V376H1165V324H1285V270H1500"/>
+    <path d="M1090 500V454H1190V410H1302V366H1405V322H1500"/>
+    <path d="M1500 80H1442V126H1388V170H1328"/>
+    <path d="M1500 420H1434V386H1380V348H1320"/>
+  </g>
+  <g fill="#5ce1d2">
+    <circle cx="1044" cy="76" r="4"/><circle cx="1165" cy="130" r="4"/><circle cx="1275" cy="190" r="4"/>
+    <circle cx="1128" cy="42" r="4"/><circle cx="1238" cy="94" r="4"/><circle cx="1368" cy="148" r="4"/>
+    <circle cx="1048" cy="432" r="4"/><circle cx="1165" cy="376" r="4"/><circle cx="1285" cy="324" r="4"/>
+    <circle cx="1190" cy="454" r="4"/><circle cx="1302" cy="410" r="4"/><circle cx="1405" cy="366" r="4"/>
+  </g>
+  <g opacity=".18" fill="#8da6c6" font-family="monospace" font-size="15">
+    <text x="1060" y="235">const build = () =&gt; create();</text>
+    <text x="1165" y="265">0101  //  1100  //  0010</text>
+    <text x="1040" y="300">return innovation;</text>
+  </g>
+  <g transform="translate(1120 154)">
+    <rect x="0" y="0" width="272" height="188" rx="15" fill="#09111d" fill-opacity=".76" stroke="#6ce0d4" stroke-opacity=".34"/>
+    <path d="M0 38H272" stroke="#6ce0d4" stroke-opacity=".22"/>
+    <circle cx="20" cy="19" r="4" fill="#ff6b6b"/><circle cx="36" cy="19" r="4" fill="#f6c768"/><circle cx="52" cy="19" r="4" fill="#63d7a6"/>
+    <g font-family="monospace" font-size="13">
+      <text x="18" y="67" fill="#7e91a9">01</text><text x="44" y="67" fill="#75d9cb">function</text><text x="113" y="67" fill="#d8e4f2"> build() {</text>
+      <text x="18" y="94" fill="#7e91a9">02</text><text x="44" y="94" fill="#d8e4f2">  code</text><text x="88" y="94" fill="#8eaaff">.create</text><text x="145" y="94" fill="#d8e4f2">();</text>
+      <text x="18" y="121" fill="#7e91a9">03</text><text x="44" y="121" fill="#d8e4f2">  automate</text><text x="121" y="121" fill="#75d9cb">();</text>
+      <text x="18" y="148" fill="#7e91a9">04</text><text x="44" y="148" fill="#d8e4f2">  return</text><text x="101" y="148" fill="#c49cff">"better";</text>
+      <text x="18" y="175" fill="#7e91a9">05</text><text x="44" y="175" fill="#d8e4f2">}</text>
+    </g>
+  </g>
+  <g transform="translate(92 92)">
+    <rect x="0" y="0" width="5" height="42" rx="2.5" fill="url(#glow)"/>
+    <text x="28" y="118" fill="#f4f7fb" font-family="Arial,Helvetica,sans-serif" font-size="92" font-weight="800" letter-spacing="2">GUNSTER</text>
+    <text x="32" y="166" fill="#9fb2c8" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="5">SOFTWARE DEVELOPER</text>
+    <path d="M32 198H520" stroke="url(#glow)" stroke-width="2" opacity=".85"/>
+    <text x="32" y="238" fill="#d0dae7" font-family="Arial,Helvetica,sans-serif" font-size="19" letter-spacing="1">BUILD  /  AUTOMATE  /  INNOVATE</text>
+    <g transform="translate(32 282)" font-family="Arial,Helvetica,sans-serif" font-size="14">
+      <rect x="0" y="0" width="110" height="32" rx="16" fill="#152637" stroke="#5dd9cd" stroke-opacity=".45"/><text x="55" y="21" fill="#a9eee4" text-anchor="middle">PYTHON</text>
+      <rect x="122" y="0" width="112" height="32" rx="16" fill="#152637" stroke="#5dd9cd" stroke-opacity=".45"/><text x="178" y="21" fill="#a9eee4" text-anchor="middle">TYPESCRIPT</text>
+      <rect x="246" y="0" width="92" height="32" rx="16" fill="#152637" stroke="#5dd9cd" stroke-opacity=".45"/><text x="292" y="21" fill="#a9eee4" text-anchor="middle">NODE.JS</text>
+      <rect x="350" y="0" width="86" height="32" rx="16" fill="#152637" stroke="#5dd9cd" stroke-opacity=".45"/><text x="393" y="21" fill="#a9eee4" text-anchor="middle">C++ / C#</text>
+    </g>
+  </g>
+  <path d="M0 476H1500" stroke="#65d9cf" stroke-opacity=".2"/>
+</svg>
