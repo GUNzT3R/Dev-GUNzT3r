@@ -4,6 +4,7 @@
 </div>
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/GUNzT3R/Dev-GUNzT3r/main/assets/gunster-mark.svg" alt="GUNSTER monogram" width="84" />
   <h1>GUNSTER · Developer Workspace</h1>
   <p><strong>Build. Automate. Innovate.</strong></p>
   <p>
