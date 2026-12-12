@@ -1,6 +1,7 @@
 <!-- GUNSTER profile README: copy this file to README.md in the username-matching repository GUNzT3R/GUNzT3R. -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/GUNzT3R/Dev-GUNzT3r/main/assets/gunster-banner.svg" alt="GUNSTER — Software Developer" width="100%" />
+  <img src="https://raw.githubusercontent.com/GUNzT3R/Dev-GUNzT3r/main/assets/gunster-mark.svg" alt="GUNSTER monogram" width="88" />
   <h1>GUNSTER</h1>
   <p><strong>Software Developer · Tools & Automation · UI/UX</strong></p>
   <p><em>Build. Create. Innovate.</em></p>
