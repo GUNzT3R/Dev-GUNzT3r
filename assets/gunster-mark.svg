@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">GUNSTER monogram</title>
+  <desc id="desc">A geometric G monogram in cyan and electric blue on a dark graphite background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d16"/><stop offset="1" stop-color="#142438"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#65ead7"/><stop offset="1" stop-color="#548cff"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="15"/></filter>
+  </defs>
+  <rect x="10" y="10" width="492" height="492" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="184" fill="none" stroke="#8ba9c9" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="256" cy="256" r="160" fill="none" stroke="url(#g)" stroke-opacity=".28" stroke-width="5"/>
+  <path d="M345 173A116 116 0 1 0 372 289H270V246H414V278A158 158 0 1 1 377 143Z" fill="url(#g)" filter="url(#shadow)" opacity=".34"/>
+  <path d="M345 173A116 116 0 1 0 372 289H270V246H414V278A158 158 0 1 1 377 143Z" fill="url(#g)"/>
+  <path d="M270 246H414" stroke="#e9fffd" stroke-opacity=".55" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="414" cy="246" r="8" fill="#e9fffd"/>
+  <path d="M84 412L128 368M384 128L428 84" stroke="#5bdacc" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+</svg>
